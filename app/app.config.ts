@@ -7,6 +7,13 @@ export default defineAppConfig({
     venue: 'Sunway Wangsa Walk',
     venueAddress: 'Wangsa Walk Mall, Jalan Wangsa Perdana 1, Wangsa Maju, 53300 Kuala Lumpur',
     mapsUrl: 'https://maps.google.com/?q=Wangsa+Walk+Mall+Kuala+Lumpur',
+    nearestStation: {
+      name: 'LRT Sri Rampai',
+      code: 'KJ4',
+      line: 'Kelana Jaya Line',
+      img: '/img/lrt-sri-rampai.webp',
+      directionsUrl: 'https://www.google.com/maps/dir/?api=1&origin=LRT+Sri+Rampai&destination=Wangsa+Walk+Mall+Kuala+Lumpur&travelmode=walking',
+    },
     finalsDate: '2026-12-12T10:00:00+08:00',
     fee: 'RM20',
     donationGiftThreshold: 'RM15',

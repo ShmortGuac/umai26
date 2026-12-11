@@ -39,6 +39,20 @@ useHead({ title: "Schedule & Venue · U-mai '26" })
             <a :href="event.mapsUrl" target="_blank" rel="noopener" class="btn-ghost mt-4 text-sm">Open in Google Maps</a>
           </div>
         </div>
+
+        <h3 class="mt-8 font-display text-xl font-bold text-white">Getting there by train</h3>
+        <div class="card mt-4 overflow-hidden">
+          <img :src="event.nearestStation.img" :alt="`${event.nearestStation.name} station entrance`" class="aspect-[4/3] w-full object-cover" loading="lazy">
+          <div class="p-6">
+            <p class="eyebrow">Nearest station</p>
+            <p class="mt-2 flex flex-wrap items-center gap-2">
+              <span class="rounded-md bg-rose px-2 py-0.5 font-display text-sm font-bold text-white">{{ event.nearestStation.code }}</span>
+              <span class="font-display text-lg font-bold text-white">{{ event.nearestStation.name }}</span>
+            </p>
+            <p class="mt-1 text-sm text-fg-muted">{{ event.nearestStation.line }}. Exit the station and walk over to {{ event.venue }}.</p>
+            <a :href="event.nearestStation.directionsUrl" target="_blank" rel="noopener" class="btn-ghost mt-4 text-sm">Walking directions</a>
+          </div>
+        </div>
       </div>
     </section>
   </div>
