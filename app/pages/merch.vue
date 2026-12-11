@@ -1,15 +1,14 @@
 <script setup lang="ts">
-const { links, merch } = useAppConfig()
+const { event, merch } = useAppConfig()
 useHead({ title: "Merch · U-mai '26" })
 </script>
 
 <template>
   <div class="container-x pt-14">
     <PageHeader eyebrow="Merchandise" title="U-mai '26 Merch">
-      Badges and keychains featuring Yuina and Tofu. Every purchase helps us run the event.
+      Badges and keychains featuring Yuina and Tofu, available on finals day at {{ event.venue }}. Every purchase helps us run the event.
       <template #actions>
-        <a v-if="merch.orderUrl" :href="merch.orderUrl" target="_blank" rel="noopener" class="btn-primary">Order now</a>
-        <a :href="links.discord" target="_blank" rel="noopener" :class="merch.orderUrl ? 'btn-ghost' : 'btn-primary'">Ask in the Discord</a>
+        <NuxtLink to="/schedule" class="btn-primary">Getting to the venue</NuxtLink>
       </template>
     </PageHeader>
 

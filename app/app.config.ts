@@ -39,9 +39,7 @@ export default defineAppConfig({
   },
   // Merchandise. Each item can be bought alone (`each`) or as part of its collection's set (`set`).
   merch: {
-    howToBuy: 'Ask in the Discord to get yours, or find us on finals day at Sunway Wangsa Walk.',
-    // Optional order form link; the button is hidden while empty.
-    orderUrl: '',
+    howToBuy: 'Walk-in only on finals day, 12 December 2026, at Sunway Wangsa Walk. There are no pre-orders or online sales.',
     collections: [
       {
         name: 'Button Badges',
