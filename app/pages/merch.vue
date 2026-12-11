@@ -37,7 +37,7 @@ useHead({ title: "Merch · U-mai '26" })
         </div>
       </div>
 
-      <p class="eyebrow mt-8">In real life</p>
+      <p class="eyebrow mt-8">Gallery</p>
       <div class="mt-3 grid gap-3" :class="c.photos.length > 1 ? 'grid-cols-3' : 'max-w-xs'">
         <img
           v-for="p in c.photos"

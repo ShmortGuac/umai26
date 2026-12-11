@@ -50,7 +50,7 @@ export default defineAppConfig({
         setNote: 'Both badges',
         items: [
           { name: 'Tofu badge', img: '/img/merch/badge-tofu.png' },
-          { name: 'Yuina SSS+ badge', img: '/img/merch/badge-yuina.png' },
+          { name: 'Yuina Badge', img: '/img/merch/badge-yuina.png' },
         ],
         photos: [
           { img: '/img/merch/photo-badges.webp', alt: 'The Yuina and Tofu button badges pinned to a bag' },
