@@ -70,6 +70,30 @@ export default defineAppConfig({
           { img: '/img/merch/photo-keychain-yuina-tofu.webp', alt: 'The Yuina holding Tofu acrylic keychain hanging from a bag' },
         ],
       },
+      {
+        name: 'Sticker Sheet',
+        each: 'RM6',
+        set: '',
+        setNote: '',
+        items: [
+          { name: 'U-mai Sticker Sheet', img: '/img/merch/sticker-sheet.webp' },
+        ],
+        photos: [] as { img: string, alt: string }[],
+      },
+      {
+        name: 'Lanyard',
+        each: 'RM10',
+        set: '',
+        setNote: '',
+        items: [
+          { name: 'U-mai Lanyard', img: '/img/merch/lanyard.png' },
+        ],
+        photos: [
+          { img: '/img/merch/photo-lanyard-1.webp', alt: 'The U-mai lanyard draped over a plush' },
+          { img: '/img/merch/photo-lanyard-2.webp', alt: 'The purple end of the U-mai lanyard with its metal clip' },
+          { img: '/img/merch/photo-lanyard-3.webp', alt: 'The U-mai lanyard laid flat, showing the chevron and star print' },
+        ],
+      },
     ],
   },
   links: {
