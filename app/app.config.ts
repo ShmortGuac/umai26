@@ -37,6 +37,43 @@ export default defineAppConfig({
       { title: 'Paramount☆Showtime!!', artist: 'Hino Isuka', difficulty: 'MASTER', level: '14', type: 'DX', img: '/img/Prelim 3.png' },
     ],
   },
+  // Merchandise. Each item can be bought alone (`each`) or as part of its collection's set (`set`).
+  merch: {
+    howToBuy: 'Ask in the Discord to get yours, or find us on finals day at Sunway Wangsa Walk.',
+    // Optional order form link; the button is hidden while empty.
+    orderUrl: '',
+    collections: [
+      {
+        name: 'Button Badges',
+        each: 'RM5',
+        set: 'RM8',
+        setNote: 'Both badges',
+        items: [
+          { name: 'Tofu badge', img: '/img/merch/badge-tofu.png' },
+          { name: 'Yuina SSS+ badge', img: '/img/merch/badge-yuina.png' },
+        ],
+        photos: [
+          { img: '/img/merch/photo-badges.webp', alt: 'The Yuina and Tofu button badges pinned to a bag' },
+        ],
+      },
+      {
+        name: 'Acrylic Keychains',
+        each: 'RM8',
+        set: 'RM20',
+        setNote: 'All three keychains',
+        items: [
+          { name: 'Yuina keychain', img: '/img/merch/keychain-yuina.png' },
+          { name: 'Tofu Ebi keychain', img: '/img/merch/keychain-tofu-ebi.png' },
+          { name: 'Yuina & Tofu keychain', img: '/img/merch/keychain-yuina-tofu.png' },
+        ],
+        photos: [
+          { img: '/img/merch/photo-keychain-yuina.webp', alt: 'The Yuina acrylic keychain hanging from a bag' },
+          { img: '/img/merch/photo-keychain-tofu-ebi.webp', alt: 'The Tofu Ebi acrylic keychain on a bag' },
+          { img: '/img/merch/photo-keychain-yuina-tofu.webp', alt: 'The Yuina holding Tofu acrylic keychain hanging from a bag' },
+        ],
+      },
+    ],
+  },
   links: {
     registration: 'https://forms.gle/Z4g3ZGGrT1d4BSFU9',
     discord: 'https://discord.com/invite/qUEvdDE8XY',
